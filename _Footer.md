@@ -1,1 +1,0 @@
-September 17, 2021 (Kickoff!) 
