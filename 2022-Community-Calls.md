@@ -18,7 +18,7 @@ See [project board](https://github.com/orgs/Call-for-Code-for-Racial-Justice/pro
 - Discussion:
    - How should we deploy updated ML models to front end: chrome extension?, page ?
   
-## January 13, 2022 - SCRUM 
+###  January 13, 2022 - SCRUM 
 
 - Working on cleaning up dataset to account for variations of toxic language
 - Reading up on different methods of profanity detection
