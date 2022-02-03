@@ -1,3 +1,23 @@
+
+# Welcome to the TakeTwo Community Call wiki!
+
+## Meeting notes 
+
+See [project board](https://github.com/orgs/Call-for-Code-for-Racial-Justice/projects/6) for sprint status.  
+
+
+### February 3, 2022
+
+- Attendees
+    - Upkar L., Demi A., Preetika S.
+
+- Updates:
+    - Francois working through data cleaning (issue:  )
+    - Preetika working on GPU estimate
+
+- Discussion:
+   - How should we deploy updated ML models to front end: chrome extension?, page ?
+  
 ## January 13, 2022 - SCRUM 
 
 - Working on cleaning up dataset to account for variations of toxic language
