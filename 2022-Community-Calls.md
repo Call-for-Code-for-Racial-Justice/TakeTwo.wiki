@@ -5,6 +5,15 @@
 
 See [project board](https://github.com/orgs/Call-for-Code-for-Racial-Justice/projects/6) for sprint status.  
 
+### February 10, 2022
+- Attendees
+    - Upkar L., Demi A., Francois P.
+
+- Updates:
+-
+
+- Discussion:
+   - Francois has connections with CRIM - Quebec NLP Research Institute (as we're thinking of MILA) 
 
 ### February 3, 2022
 
